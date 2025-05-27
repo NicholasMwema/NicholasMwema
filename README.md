@@ -1,0 +1,6 @@
+- 👋 Hi, I’m Nicholas Gatimu Mwema
+- 👀 I’m interested in Data Analysis and Database Administration Field of Profession and Practice
+- 🌱 I’m currently improving my Data Analytics Skills and Database Administration Knowledge and Proficiency
+- 💞️ I’m looking to collaborate on building projects for my E-Portfolio
+- 📫 You can reach me via nicholasgatimu@gmail.com and/or +254722537412
+- 😄 It is always a pleasure networking and learning more about technical expertise in Data Analytics and Database Administration
